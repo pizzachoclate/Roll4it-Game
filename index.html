@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roll4It</title>
+<link rel="stylesheet" href="style.css">
+<script src="game.js" defer></script>
+</head>
+<body>
+<main>
+<header><div class="eyebrow">ROLL4IT · DICE GAME</div><h1>Roll4It</h1><p>Match the cards. Earn points. First to 40 wins.</p></header>
+<nav aria-label="Game menu" id="menu">
+<button id="start">Play game</button><button id="rules" class="secondary">Game rules</button><button id="leaders" class="secondary">Leaderboard</button>
+</nav>
+<section id="setup" hidden>
+<h2>Player names</h2>
+<form id="names"><label>Player one <input id="name1" maxlength="19" required placeholder="Player 1"></label>
+<label>Player two <input id="name2" maxlength="19" required placeholder="Player 2"></label>
+<button type="submit">Start game</button><button type="button" class="secondary back">Back</button></form>
+</section>
+<section id="game" hidden>
+<div id="scores" class="scores"></div>
+<h2 id="turn"></h2>
+<p>Choose an available die, then choose a card to commit it to. End your turn when ready.</p>
+<h3>Scoring cards</h3><div id="cards" class="cards"></div>
+<h3>Your available dice</h3><div id="dice" class="dice"></div>
+<p id="selection" aria-live="polite"></p>
+<div class="actions"><button id="end">End turn</button><button id="quit" class="secondary">Return to menu</button></div>
+</section>
+<section id="results" hidden><h2 id="winner"></h2><p id="finalScores"></p><button class="back">Main menu</button></section>
+<section id="info" hidden><h2 id="infoTitle"></h2><div id="infoBody"></div><button class="secondary back">Back to menu</button></section>
+<p id="message" role="status" aria-live="polite"></p>
+</main>
+</body>
+</html>
